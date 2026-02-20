@@ -1,0 +1,17 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+
+# VS Code
+.vscode/
+
+# Dev Container
+.devcontainer/
+
+# Clang
+.clangd
+
+# Python cache
+__pycache__/
+*.pyc
